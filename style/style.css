@@ -1,3 +1,16 @@
+@import url("https://cdn.web-fonts.ge/fonts/alkdots/css/alkdots.min.css");
+
+@font-face {
+    font-family: 'font1';
+    src: url('../fonts/bpg-nuskha-modern-webfont.eot'); /* IE9 Compat Modes */
+    src: url('../fonts/bpg-nuskha-modern-webfont.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+         url('../fonts/bpg-nuskha-modern-webfont.woff2') format('woff2'), /* Super Modern Browsers */
+         url('../fonts/bpg-nuskha-modern-webfont.woff') format('woff'), /* Pretty Modern Browsers */
+         url('../fonts/bpg-nuskha-modern-webfont.ttf') format('truetype'), /* Safari, Android, iOS */
+         url('../fonts/bpg-nuskha-modern-webfont.svg#bpg_nuskha_modernregular') format('svg'); /* Legacy iOS */
+}
+
+
 *{
     margin: 0;
     padding: 0;
@@ -9,6 +22,7 @@ nav li {
 }
 nav{
     display: inline-block;
+    font-family: 'font1';
 }
 
 
@@ -37,6 +51,7 @@ header{
     padding: 19px;
     margin: 10px;
     display: inline-block;
+    font-family: 'font1';
 
 }
 
@@ -44,6 +59,25 @@ ul a {
     margin-right: 20px;
 }
 
-.logo{
-    margin-right: 506px;
+
+
+section h3 {
+    font-family: "ALKDots", sans-serif;
+
+}
+
+.servisebi {
+    width: 463px;
+    height: 79px;
+    display: inline-block;
+}
+
+.block{
+    width: 70px;
+    height: 70px;
+    background-color: #F9F9F9;
+}
+
+.block_blue{
+    background-color: #0A22F4;
 }
